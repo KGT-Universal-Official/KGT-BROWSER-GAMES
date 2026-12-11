@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kgt-universal-official.github.io/KGT-BROWSER-GAMES/sitemap.xml
