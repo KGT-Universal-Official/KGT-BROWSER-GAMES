@@ -1,0 +1,6 @@
+{
+  "name": "KGT PC BROWSER GAMES",
+  "description": "Official dark-themed PC browser gaming portal by KGT Universal — instant play, zero downloads, 100% free with unlimited playtime.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
